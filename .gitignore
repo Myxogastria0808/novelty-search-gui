@@ -1,1 +1,5 @@
+# Nix
+/.direnv
+
+# Rust
 /target
